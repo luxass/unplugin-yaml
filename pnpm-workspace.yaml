@@ -21,8 +21,8 @@ catalogs:
     "@types/node": 26.6.5
     astro: 7.3.8
     esbuild: 0.28.2
-    oxfmt: 0.72.0
-    oxlint: 1.87.0
+    oxfmt: 0.80.0
+    oxlint: 1.95.0
     oxlint-tsgolint: 7.0.2004
     publint: 0.3.25
     rolldown: 1.2.13
