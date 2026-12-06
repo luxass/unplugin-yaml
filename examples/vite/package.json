@@ -10,8 +10,8 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "typescript": "catalog:dev",
+    "typescript": "catalog:types",
     "unplugin-yaml": "workspace:*",
-    "vite": "catalog:dev"
+    "vite": "catalog:bundlers"
   }
 }

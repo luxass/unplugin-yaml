@@ -13,34 +13,42 @@ minimumReleaseAgeExclude:
   - pnpm@11.8.0
 
 catalogs:
-  dev:
-    "@luxass/utils": 2.7.5
-    "@nuxt/kit": 4.6.1
-    "@nuxt/schema": 4.6.4
-    "@rspack/core": 2.2.8
-    "@types/node": 26.6.5
-    astro: 7.4.7
-    esbuild: 0.28.2
-    oxfmt: 0.72.0
-    oxlint: 1.87.0
-    oxlint-tsgolint: 7.0.2004
+  build:
     publint: 0.3.25
-    rolldown: 1.2.13
-    rollup: 4.64.5
-    tsdown: 0.23.1
-    typescript: 7.0.2
-    vite: 8.3.4
-    vitest: 5.0.3
-    vitest-testdirs: 4.5.1
-    webpack: 5.111.1
+    tsdown: 0.23.7
 
-  example:
-    "@rspack/cli": 2.2.8
-    "@rspack/dev-server": 2.2.1
+  bundlers:
+    "@rspack/cli": 2.3.4
+    "@rspack/core": 2.3.4
+    "@rspack/dev-server": 2.2.3
+    esbuild: 0.28.2
+    rolldown: 1.3.4
+    rollup: 4.69.2
+    vite: 8.4.0
+    webpack: 5.113.0
+
+  frameworks:
+    "@nuxt/kit": 4.7.1
+    "@nuxt/schema": 4.7.1
+    astro: 7.4.7
+
+  lint:
+    oxfmt: 0.72.0
+    oxlint: 1.96.0
+    oxlint-tsgolint: 7.0.2009
+
+  test:
+    "@luxass/utils": 2.7.5
+    vitest: 5.1.2
+    vitest-testdirs: 4.5.3
+
+  types:
+    "@types/node": 26.6.11
+    typescript: 7.0.2
 
   runtime:
-    "@rollup/pluginutils": 5.4.0
-    unplugin: 3.4.0
+    "@rollup/pluginutils": 5.5.1
+    unplugin: 3.7.0
     yaml: 2.9.1
 
 onlyBuiltDependencies:
