@@ -10,10 +10,10 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@rspack/cli": "catalog:example",
-    "@rspack/core": "catalog:dev",
-    "@rspack/dev-server": "catalog:example",
-    "typescript": "catalog:dev",
+    "@rspack/cli": "catalog:bundlers",
+    "@rspack/core": "catalog:bundlers",
+    "@rspack/dev-server": "catalog:bundlers",
+    "typescript": "catalog:types",
     "unplugin-yaml": "workspace:*"
   }
 }

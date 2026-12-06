@@ -163,28 +163,49 @@ settings:
   excludeLinksFromLockfile: false
 
 catalogs:
-  dev:
-    '@luxass/utils':
-      specifier: 2.7.5
-      version: 2.7.5
+  build:
+    publint:
+      specifier: 0.3.25
+      version: 0.3.25
+    tsdown:
+      specifier: 0.23.7
+      version: 0.23.7
+  bundlers:
+    '@rspack/cli':
+      specifier: 2.3.4
+      version: 2.3.4
+    '@rspack/core':
+      specifier: 2.3.4
+      version: 2.3.4
+    '@rspack/dev-server':
+      specifier: 2.2.3
+      version: 2.2.3
+    esbuild:
+      specifier: 0.28.2
+      version: 0.28.2
+    rolldown:
+      specifier: 1.3.4
+      version: 1.3.4
+    rollup:
+      specifier: 4.69.2
+      version: 4.69.2
+    vite:
+      specifier: 8.4.0
+      version: 8.4.0
+    webpack:
+      specifier: 5.113.0
+      version: 5.113.0
+  frameworks:
     '@nuxt/kit':
       specifier: 4.7.1
       version: 4.7.1
     '@nuxt/schema':
       specifier: 4.7.1
       version: 4.7.1
-    '@rspack/core':
-      specifier: 2.3.4
-      version: 2.3.4
-    '@types/node':
-      specifier: 26.6.11
-      version: 26.6.11
     astro:
       specifier: 7.4.7
       version: 7.4.7
-    esbuild:
-      specifier: 0.28.2
-      version: 0.28.2
+  lint:
     oxfmt:
       specifier: 0.72.0
       version: 0.72.0
@@ -194,40 +215,6 @@ catalogs:
     oxlint-tsgolint:
       specifier: 7.0.2009
       version: 7.0.2009
-    publint:
-      specifier: 0.3.25
-      version: 0.3.25
-    rolldown:
-      specifier: 1.3.4
-      version: 1.3.4
-    rollup:
-      specifier: 4.69.2
-      version: 4.69.2
-    tsdown:
-      specifier: 0.23.7
-      version: 0.23.7
-    typescript:
-      specifier: 7.0.2
-      version: 7.0.2
-    vite:
-      specifier: 8.4.0
-      version: 8.4.0
-    vitest:
-      specifier: 5.1.2
-      version: 5.1.2
-    vitest-testdirs:
-      specifier: 4.5.3
-      version: 4.5.3
-    webpack:
-      specifier: 5.113.0
-      version: 5.113.0
-  example:
-    '@rspack/cli':
-      specifier: 2.3.4
-      version: 2.3.4
-    '@rspack/dev-server':
-      specifier: 2.2.3
-      version: 2.2.3
   runtime:
     '@rollup/pluginutils':
       specifier: 5.5.1
@@ -238,6 +225,23 @@ catalogs:
     yaml:
       specifier: 2.9.1
       version: 2.9.1
+  test:
+    '@luxass/utils':
+      specifier: 2.7.5
+      version: 2.7.5
+    vitest:
+      specifier: 5.1.2
+      version: 5.1.2
+    vitest-testdirs:
+      specifier: 4.5.3
+      version: 4.5.3
+  types:
+    '@types/node':
+      specifier: 26.6.11
+      version: 26.6.11
+    typescript:
+      specifier: 7.0.2
+      version: 7.0.2
 
 importers:
 
@@ -254,76 +258,76 @@ importers:
         version: 2.9.1
     devDependencies:
       '@luxass/utils':
-        specifier: catalog:dev
+        specifier: catalog:test
         version: 2.7.5
       '@nuxt/kit':
-        specifier: catalog:dev
+        specifier: catalog:frameworks
         version: 4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.1)(dotenv@17.4.2)(giget@3.2.0)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.3.4)(unplugin@3.7.0(@rspack/core@2.3.4)(esbuild@0.28.2)(rolldown@1.3.4)(rollup@4.69.2)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))(webpack@5.113.0(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.33)(sharp@0.35.4(@types/node@26.6.11))(svgo@4.1.0)))
       '@nuxt/schema':
-        specifier: catalog:dev
+        specifier: catalog:frameworks
         version: 4.7.1
       '@rspack/core':
-        specifier: catalog:dev
+        specifier: catalog:bundlers
         version: 2.3.4
       '@types/node':
-        specifier: catalog:dev
+        specifier: catalog:types
         version: 26.6.11
       astro:
-        specifier: catalog:dev
+        specifier: catalog:frameworks
         version: 7.4.7(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
       esbuild:
-        specifier: catalog:dev
+        specifier: catalog:bundlers
         version: 0.28.2
       oxfmt:
-        specifier: catalog:dev
+        specifier: catalog:lint
         version: 0.72.0
       oxlint:
-        specifier: catalog:dev
+        specifier: catalog:lint
         version: 1.96.0(oxlint-tsgolint@7.0.2009)
       oxlint-tsgolint:
-        specifier: catalog:dev
+        specifier: catalog:lint
         version: 7.0.2009
       publint:
-        specifier: catalog:dev
+        specifier: catalog:build
         version: 0.3.25
       rolldown:
-        specifier: catalog:dev
+        specifier: catalog:bundlers
         version: 1.3.4
       rollup:
-        specifier: catalog:dev
+        specifier: catalog:bundlers
         version: 4.69.2
       tsdown:
-        specifier: catalog:dev
+        specifier: catalog:build
         version: 0.23.7(publint@0.3.25)(typescript@7.0.2)
       typescript:
-        specifier: catalog:dev
+        specifier: catalog:types
         version: 7.0.2
       vite:
-        specifier: catalog:dev
+        specifier: catalog:bundlers
         version: 8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
       vitest:
-        specifier: catalog:dev
+        specifier: catalog:test
         version: 5.1.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1))
       vitest-testdirs:
-        specifier: catalog:dev
+        specifier: catalog:test
         version: 4.5.3(vitest@5.1.2(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)))
       webpack:
-        specifier: catalog:dev
+        specifier: catalog:bundlers
         version: 5.113.0(csso@5.0.5)(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.33)(sharp@0.35.4(@types/node@26.6.11))(svgo@4.1.0)
 
   examples/rspack:
     devDependencies:
       '@rspack/cli':
-        specifier: catalog:example
+        specifier: catalog:bundlers
         version: 2.3.4(@rspack/core@2.3.4)(@rspack/dev-server@2.2.3(@rspack/core@2.3.4))
       '@rspack/core':
-        specifier: catalog:dev
+        specifier: catalog:bundlers
         version: 2.3.4
       '@rspack/dev-server':
-        specifier: catalog:example
+        specifier: catalog:bundlers
         version: 2.2.3(@rspack/core@2.3.4)
       typescript:
-        specifier: catalog:dev
+        specifier: catalog:types
         version: 7.0.2
       unplugin-yaml:
         specifier: workspace:*
@@ -332,13 +336,13 @@ importers:
   examples/vite:
     devDependencies:
       typescript:
-        specifier: catalog:dev
+        specifier: catalog:types
         version: 7.0.2
       unplugin-yaml:
         specifier: workspace:*
         version: link:../..
       vite:
-        specifier: catalog:dev
+        specifier: catalog:bundlers
         version: 8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
 
 packages:
@@ -1652,9 +1656,6 @@ packages:
 
   '@types/node@26.6.11':
     resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
-
-  '@types/node@26.6.5':
-    resolution: {integrity: sha512-uMzsv9stDdofIZBx4UGh4Z9ZgXnGC9seRDscilBcTHAeOFk67MZg/k9bWVfO+bk4qZmG+l52hRnLwUiH2LnJTg==}
 
   '@types/unist@3.0.3':
     resolution: {integrity: sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==}
@@ -4081,10 +4082,6 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@types/node@26.6.5':
-    dependencies:
-      undici-types: 8.9.0
-
   '@types/unist@3.0.3': {}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
@@ -4672,7 +4669,7 @@ snapshots:
 
   jest-worker@27.5.1:
     dependencies:
-      '@types/node': 26.6.5
+      '@types/node': 26.6.11
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
